@@ -1,0 +1,51 @@
+# === Build / temp artefacts ===
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*Notes.bib
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+
+# === Local derived data / caches ===
+# Everything in output/ is re-derivable by running the scripts in notebooks/.
+# It is kept LOCALLY so the repo is self-contained and runnable, but is NOT
+# committed/uploaded -- except the two machine-readable table products and the
+# output README. (See README.md for the regeneration recipe.)
+output/*
+!output/boo3_21mem_machine_readable.csv
+!output/boo3_5rrl_machine_readable.csv
+!output/README.md
+# Superseded / debug spray caches (already inside output/, listed explicitly for clarity)
+*_oldLMC.pkl
+*_WIGGLE.pkl
+
+# === External input data (symlinked locally from elsewhere on disk; NOT committed) ===
+# These large catalogs/sims live outside the repo (see README.md for where to get
+# them). They are symlinked into data/ so the pipeline runs, but never uploaded.
+# - cat_s5_public_dr2.0_beta0.fits: proprietary full S5 DR2 catalog (NOT for public
+#   release; the committed data/boo3_input_120.csv stamp is the public subset).
+# - boo3_v1_1e6.0Msun_McMillan.h5: 92 MB restricted N-body snapshot (Zenodo at publication).
+data/cat_s5_public_dr2.0_beta0.fits
+data/boo3_v1_1e6.0Msun_McMillan.h5
+# vasiliev2021_sgr_catalog.dat is now committed directly (7.7 MB, public Zenodo data)
+
+# === Editor / scratch ===
+*.swp
+*.bak
+.vscode/
+.idea/
+
+# === Paper drafts (kept outside this repo) ===
+paper/
+paper_ojap/
+paper_aas/
+
+# === Internal working notes for Claude (private; never upload) ===
+CLAUDE.md
+
+# Proprietary S5 DR3 stream product (not public until S5 DR3 release) -- used by nb04 fig10
+data/all_streams_DR3_v7_snr5_McMillan17Best.fits
