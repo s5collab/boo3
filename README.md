@@ -89,7 +89,6 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/04_action_peri_sgr
 | `02_compute_spray.py` | `galpy` particle-spray tidal-stream caches in `output/` (~2–3 h) |
 | `00_check_sim_centers.py` | Diagnostic check of the N-body snapshot centering |
 | `01b_build_rrl_csv.py` | **`output/boo3_5rrl_machine_readable.csv`** — the 5 RR Lyrae (Table 4), built from the committed RRL stamp |
-| `01c_compute_tperi.py` | Seeded MC for the time of the most recent pericentric passage (Section 5.1 t_peri values, with and without the LMC) |
 | `01_members_gmm_orbits.ipynb` | Figs 1, 2, 3, 4 and appendix Figs `figA1`–`figA4`; the LaTeX bodies of Tables 3, 4, A1, B1; and **`output/boo3_21mem_machine_readable.csv`** (the 21 members, Table 3) |
 | `02_streamtrack_fig5.ipynb` | Fig 5 (stream-track grid) |
 | `03_velocity_gradient_fig7_8.ipynb` | Figs 7 and 8 (velocity-gradient comparison; φ₁ stream diagnostic) |
