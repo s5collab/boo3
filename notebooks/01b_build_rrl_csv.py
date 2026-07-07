@@ -29,7 +29,7 @@ OUT_CSV      = ROOT / "output" / "boo3_5rrl_machine_readable.csv"
 RA_BOO3  = 209.5567   # deg
 DEC_BOO3 = 26.5529    # deg
 
-# --- per-RRL values from the paper (Section 4 / Table 2) -----------------------
+# --- per-RRL values from the paper (Section 4 / Table 4) -----------------------
 # Order: 3 S5 RRLs (top), then Geha+2026 RRL, then Carlin+2018 RRL.
 RRL_ROWS = [
     # (source_id,           catalog,     decam_g0, decam_r0,  vel,     vel_err, snr, A_G,    mu,    mu_err, d_kpc, d_kpc_err)

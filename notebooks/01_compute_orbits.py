@@ -286,9 +286,9 @@ def gradient_mc(pot, n_real, label, seed=2024,
     orb_c_b = Orbit(PARAMS_6D, solarmotion=SOLAR_MOTION, radec=True, **get_physical(McMillan17))
     orb_c_f = Orbit(PARAMS_6D, solarmotion=SOLAR_MOTION, radec=True, **get_physical(McMillan17))
     orb_c_b.integrate(ts_b, pot); orb_c_f.integrate(ts_f, pot)
-    ra_c   = np.concatenate([np.asarray(orb_c_b.ra(ts_b))[::-1],   np.asarray(orb_c_f.ra(ts_f))])
-    dec_c  = np.concatenate([np.asarray(orb_c_b.dec(ts_b))[::-1],  np.asarray(orb_c_f.dec(ts_f))])
-    vlos_c = np.concatenate([np.asarray(orb_c_b.vlos(ts_b))[::-1], np.asarray(orb_c_f.vlos(ts_f))])
+    ra_c   = np.concatenate([np.asarray(orb_c_b.ra(ts_b))[::-1],   np.asarray(orb_c_f.ra(ts_f))[1:]])
+    dec_c  = np.concatenate([np.asarray(orb_c_b.dec(ts_b))[::-1],  np.asarray(orb_c_f.dec(ts_f))[1:]])
+    vlos_c = np.concatenate([np.asarray(orb_c_b.vlos(ts_b))[::-1], np.asarray(orb_c_f.vlos(ts_f))[1:]])
     i0 = n_step - 1
     gE_c, gN_c = _orbit_gradient_from_arr(ra_c, dec_c, vlos_c, i0)
 
@@ -299,9 +299,9 @@ def gradient_mc(pot, n_real, label, seed=2024,
     ra_f = np.asarray(orb_m_f.ra(ts_f)); dec_f = np.asarray(orb_m_f.dec(ts_f)); v_f = np.asarray(orb_m_f.vlos(ts_f))
     gE = np.full(n_real, np.nan); gN = np.full(n_real, np.nan)
     for i in range(n_real):
-        ra_i  = np.concatenate([ra_b[i, :][::-1],  ra_f[i, :]])
-        dec_i = np.concatenate([dec_b[i, :][::-1], dec_f[i, :]])
-        v_i   = np.concatenate([v_b[i, :][::-1],   v_f[i, :]])
+        ra_i  = np.concatenate([ra_b[i, :][::-1],  ra_f[i, 1:]])
+        dec_i = np.concatenate([dec_b[i, :][::-1], dec_f[i, 1:]])
+        v_i   = np.concatenate([v_b[i, :][::-1],   v_f[i, 1:]])
         gE[i], gN[i] = _orbit_gradient_from_arr(ra_i, dec_i, v_i, i0)
     return dict(gE=gE, gN=gN, gE_c=gE_c, gN_c=gN_c, p6=p6_many)
 
