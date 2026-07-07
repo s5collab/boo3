@@ -115,7 +115,7 @@ git-ignored and never uploaded. To run the pipeline, place these files
 | `cat_s5_public_dr2.0_beta0.fits` | large | S⁵ DR2 spectroscopic catalog: full-field background in Figs 1 & B1, and the GMM input build | S⁵ DR2 release (T. S. Li et al., in prep., expected summer 2026). A 120-star stamp (`data/boo3_input_120.csv`, committed) lets the GMM be re-run **without** this file. |
 | `boo3_v1_1e6.0Msun_McMillan.h5` | ~92 MB | Restricted N-body snapshot for the velocity-gradient comparison (§6.2) and `00_check_sim_centers.py` | Zenodo at publication; or contact the authors. |
 | `boo3_v1_1e6.0Msun_galpy.h5` | ~92 MB | Same 1e6 Msun N-body run integrated in MWPotential2014 -- the second (green) band in Fig 8 (`03_velocity_gradient_fig7_8.ipynb`) | Zenodo at publication; or contact the authors. |
-| `all_streams_DR3_v7_snr5_McMillan17Best.fits` | ~2.6 MB | S⁵ DR3 stellar-stream catalog for the Fig 10 stream comparison (`04_action_peri_sgr_fig9_10_11.ipynb`) | Proprietary until the S⁵ DR3 release (T. S. Li et al., in prep.); contact the authors. |
+| `all_streams_DR3_v7_snr5_McMillan17Best.fits` | ~2.6 MB | S⁵ stellar-stream catalog (Li et al. 2022) for the Fig 10 stream comparison (`04_action_peri_sgr_fig9_10_11.ipynb`) | Proprietary until the S⁵ DR2 release (T. S. Li et al., in prep.); contact the authors. |
 
 (The Sgr stream catalog of Vasiliev & Belokurov 2021, `data/vasiliev2021_sgr_catalog.dat`,
 ~7.7 MB, used in Figs 9–11, **is** committed directly — it is small, public Zenodo data.)
