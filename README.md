@@ -48,7 +48,7 @@ the LaTeX Table 3 in the paper.
   title   = "{Bo{\"o}tes III is a Tidally Disrupting Ultra-Faint Dwarf Galaxy on an Eccentric Polar Orbit}",
   journal = {The Open Journal of Astrophysics},
   year    = 2026,
-  note    = {in preparation}
+  note    = {submitted}
 }
 ```
 
