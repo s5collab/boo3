@@ -1,7 +1,7 @@
-# Boötes III — Active Tidal Disruption with $S^5$ + Gaia DR3
+# Boötes III: a Tidally Disrupting Ultra-Faint Dwarf Galaxy on an Eccentric Polar Orbit
 
 This repository contains the code, intermediate data, and figures for
-**Li et al. (2026), "Boötes III: Active Tidal Disruption Confirmed with $S^5$ and Gaia DR3"**.
+**Li et al. (2026), "Boötes III is a Tidally Disrupting Ultra-Faint Dwarf Galaxy on an Eccentric Polar Orbit"**.
 It includes only the analysis pipeline and figures, not the paper text; the paper is to appear in *The Open Journal of Astrophysics* (OJAp).
 
 ## Layout
@@ -24,7 +24,7 @@ to (the 120-star catalog):
 
 | File | Contents |
 |---|---|
-| **`output/boo3_21mem_machine_readable.csv`** | The 21 high-probability Boötes III RGB members from the GMM fit ($P_{\rm mem} > 0.95$) — the same stars listed in Table 3 of the paper. Columns: Gaia DR3 `source_id`, sky position (`ra`, `dec`, plus tangent-plane offsets from the new centroid), dereddened DECam $g_0, r_0$, $S^5$ heliocentric RV and error, $S^5$ [Fe/H] and error, Gaia DR3 proper motions and errors with the correlation coefficient, $S^5$ S/N and the GMM-input quality flag, and the median GMM membership probability with its 16/84-percentile interval. This is the machine-readable companion table. |
+| **`output/boo3_21mem_machine_readable.csv`** | The 21 high-probability Boötes III RGB members from the GMM fit ($P_{\rm mem} > 0.95$) — the same stars listed in Table 3 of the paper. Columns: Gaia DR3 `source_id`, sky position (`ra`, `dec`, plus tangent-plane offsets from the new centroid), dereddened Legacy Survey DR9 $g_0, r_0$, $S^5$ heliocentric line-of-sight velocity and error, $S^5$ [Fe/H] and error, Gaia DR3 proper motions and errors with the correlation coefficient, $S^5$ S/N and the GMM-input quality flag, and the median GMM membership probability with its 16/84-percentile interval. This is the machine-readable companion table. |
 | **`output/boo3_5rrl_machine_readable.csv`** | The five Boötes III RR Lyrae stars used in the distance derivation (Table 4 of the paper): three identified by cross-matching the $S^5$ DR2 footprint with the Gaia DR3 RR Lyrae catalogue, plus one match each from the Keck/DEIMOS catalogue of Geha+2026 and the MMT/Hectospec catalogue of Carlin+2018. The `source_catalog` column flags the provenance (`S5` / `Geha2026` / `Carlin2018`); $S^5$-specific columns (`decam_g0`, `decam_r0`, `vel_calib`, `vel_calib_std`, `best_sn_1700d`) are left blank for the two literature-only RRLs. Includes Gaia DR3 PMs, intensity-averaged $G$, RRL type and period, plus the per-star $A_G$, distance modulus, and heliocentric distance adopted in this work. |
 | **`data/boo3_input_120.csv`** | The 120-star input catalog to which the Gaussian mixture model is fit — the small post-cut "stamp" of $S^5$ DR2 around Boötes III that survives our quality + ellipse + PM-box cuts. Although $S^5$ DR2 itself is not yet public (release expected summer 2026, T. S. Li et al., in preparation), distributing this stamp lets anyone re-run the GMM and reproduce the 21-member list using only the public code in this repository. |
 
@@ -45,7 +45,7 @@ the LaTeX Table 3 in the paper.
 ```bibtex
 @ARTICLE{Li2026BooIII,
   author  = {{Li}, Ting S. and {S$^5$ Collaboration}},
-  title   = "{Bo{\"o}tes III: Active Tidal Disruption Confirmed with $S^5$ and Gaia DR3}",
+  title   = "{Bo{\"o}tes III is a Tidally Disrupting Ultra-Faint Dwarf Galaxy on an Eccentric Polar Orbit}",
   journal = {The Open Journal of Astrophysics},
   year    = 2026,
   note    = {in preparation}

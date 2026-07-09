@@ -48,5 +48,5 @@ paper_aas/
 # === Internal working notes for Claude (private; never upload) ===
 CLAUDE.md
 
-# Proprietary S5 DR3 stream product (not public until S5 DR3 release) -- used by nb04 fig10
+# S5 stellar-stream catalog (Li et al. 2022; not public until the S5 DR2 release) -- used by nb04 fig10
 data/all_streams_DR3_v7_snr5_McMillan17Best.fits
