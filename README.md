@@ -1,4 +1,4 @@
-# Boötes III: a Tidally Disrupting Ultra-Faint Dwarf Galaxy on an Eccentric Polar Orbit
+# Boötes III is a Tidally Disrupting Ultra-Faint Dwarf Galaxy on an Eccentric Polar Orbit
 
 This repository contains the code, intermediate data, and figures for
 **Li et al. (2026), "Boötes III is a Tidally Disrupting Ultra-Faint Dwarf Galaxy on an Eccentric Polar Orbit"**.
