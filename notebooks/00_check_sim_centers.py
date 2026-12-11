@@ -14,7 +14,7 @@ import h5py, numpy as np
 
 PROJ        = Path(__file__).resolve().parent.parent
 DATA_DIR    = PROJ / "data"
-SIM_FILE    = DATA_DIR / "boo3_v1_1e6.0Msun_McMillan.h5"
+SIM_FILE    = DATA_DIR / "boo3_v3_1e6.0Msun_McMillan.h5"
 OUT_NPZ     = PROJ / "output" / "sim_centers.npz"
 
 # --- Input 6D from the GMM fit (matches notebooks/01_compute_orbits.py) ---

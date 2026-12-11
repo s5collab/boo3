@@ -48,7 +48,9 @@ the LaTeX Table 3 in the paper.
   title   = "{Bo{\"o}tes III is a Tidally Disrupting Ultra-Faint Dwarf Galaxy on an Eccentric Polar Orbit}",
   journal = {The Open Journal of Astrophysics},
   year    = 2026,
-  note    = {submitted}
+  eprint  = {2607.07803},
+  archivePrefix = {arXiv},
+  note    = {accepted}
 }
 ```
 
@@ -113,8 +115,8 @@ git-ignored and never uploaded. To run the pipeline, place these files
 | File (in `data/`) | ~Size | Used for | Where to obtain |
 |---|---|---|---|
 | `cat_s5_public_dr2.0_beta0.fits` | large | S⁵ DR2 spectroscopic catalog: full-field background in Figs 1 & B1, and the GMM input build | S⁵ DR2 release (T. S. Li et al., in prep., expected summer 2026). A 120-star stamp (`data/boo3_input_120.csv`, committed) lets the GMM be re-run **without** this file. |
-| `boo3_v1_1e6.0Msun_McMillan.h5` | ~92 MB | Restricted N-body snapshot for the velocity-gradient comparison (§6.2) and `00_check_sim_centers.py` | Zenodo at publication; or contact the authors. |
-| `boo3_v1_1e6.0Msun_galpy.h5` | ~92 MB | Same 1e6 Msun N-body run integrated in MWPotential2014 -- the second (green) band in Fig 8 (`03_velocity_gradient_fig7_8.ipynb`) | Zenodo at publication; or contact the authors. |
+| `boo3_v3_1e6.0Msun_McMillan.h5` | ~96 MB | Restricted N-body snapshot for the velocity-gradient comparison (§6.2) and `00_check_sim_centers.py` | Zenodo: <https://doi.org/10.5281/zenodo.25097135>. |
+| `boo3_v3_1e6.0Msun_galpy.h5` | ~96 MB | Same 1e6 Msun N-body run integrated in MWPotential2014 -- the second (green) band in Fig 8 (`03_velocity_gradient_fig7_8.ipynb`) | Zenodo: <https://doi.org/10.5281/zenodo.25097135>. |
 | `all_streams_DR3_v7_snr5_McMillan17Best.fits` | ~2.6 MB | S⁵ stellar-stream catalog (Li et al. 2022) for the Fig 10 stream comparison (`04_action_peri_sgr_fig9_10_11.ipynb`) | Proprietary until the S⁵ DR2 release (T. S. Li et al., in prep.); contact the authors. |
 
 (The Sgr stream catalog of Vasiliev & Belokurov 2021, `data/vasiliev2021_sgr_catalog.dat`,
@@ -142,8 +144,8 @@ stamp) **are** committed.
   entirely), and everything else in `output/` (GMM chains, orbit/spray/action
   caches, N-body-derived products). These are produced by running the scripts in
   `notebooks/` and are kept locally so the repo is runnable end-to-end, but are
-  not uploaded. Regenerate them with the recipe above, or obtain them from Zenodo
-  at publication.
+  not uploaded. Regenerate them with the recipe above. The N-body snapshots
+  are archived on Zenodo at <https://doi.org/10.5281/zenodo.25097135>.
 
 ## Compute provenance
 
